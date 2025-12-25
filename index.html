@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project Library</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>
+          My Bookshelf
+        </h1>
+        <button class="btn-add">
+          Add Book
+        </button>
+
+
+      </header>
+      <main>
+
+        <div class="bookshelf">
+          <div class="book-card">
+            <div class="book-title">The Lord of the Rings</div>
+            <div class="book-author">John Ronald Reuel Tolkien</div>
+            <div class="book-pages">500</div>
+            <div class="book-read">Read</div>
+            <button class="book-state">done</button>
+            <button class="book-delete">remove</button>
+    
+        </div>
+        
+      </main>
+      <footer></footer>
+      <div class="model">
+        <form  class="add-book">
+          <h3>Add new Book</h3>
+          <input class="title" id="title" type="text" placeholder="Title" required maxlength="100"/>
+          <input class="author" id="author" type="text" placeholder="Author" required maxlength="100"/>
+          <input class="pages" id="pages" type="number" placeholder="Pages" required min="1"/>          
+          <label for="is-read">Have you read it?</label>
+          <input class="is-read" type="checkbox" id="is-read"/>
+          <input class="btn btn-light-green" type="submit" value="Add Book"/>
+        </form>
+      </div>
+    </div>
+    
+    <script src="script.js"></script>
+  </body>
+</html>
